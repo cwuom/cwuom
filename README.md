@@ -5,10 +5,16 @@
 <br>
 <br>
 
-[<img src="https://ghfind.com/api/card/cwuom?theme=light&variant=path" alt="GitHub Roast" width="500" />](https://ghfind.com/u/cwuom?ref=badge)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=cwuom&include_all_commits=true&theme=graywhite)](https://github-stats-extended.vercel.app/api?username=cwuom&include_all_commits=true&theme=graywhite)
+
+<br>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=cwuom&layout=compact&langs_count=16&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=cwuom&layout=compact&langs_count=16&theme=light_github)
+
 <br>
 <br>
-<br>
+
+
 ![:cwuom](https://moe-counter.lxchapu.com/:cwuom?theme=moebooru)
 
 
